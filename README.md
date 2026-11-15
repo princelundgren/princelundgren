@@ -11,7 +11,7 @@ I architect cloud systems, build the software that runs on them, and tinker with
 - <img src="assets/prince-skills-icon.webp" width="16" height="16" alt=""> **[prince-skills](https://github.com/princelundgren/prince-skills)** — rules, skills, agents and hooks that make coding agents check facts, own mistakes and pressure-test plans. For Claude Code, Qwen Code and Kiro CLI.
 - **[automator-collection](https://github.com/princelundgren/automator-collection)** ⭐ 180+ — Automator workflows and AppleScripts that simplify everyday tasks on the Mac.
 - <img src="assets/prince-auto-quality-youtube-icon.svg" width="16" height="16" alt=""> **[prince-auto-quality-youtube-extension](https://github.com/princelundgren/prince-auto-quality-youtube-extension)** — a Chromium extension that starts YouTube videos at your chosen quality, with no switch or restart once playback begins.
-- <img src="assets/princetronics-icon.webp" width="16" height="16" alt=""> **[PrinceTronics](https://www.princetronics.com)** — maker build guides for Arduino, Raspberry Pi and more. [Source of the new site](https://github.com/princelundgren/princetronics-site)
+- <img src="assets/princetronics-icon.webp" width="16" height="16" alt=""> **[PrinceTronics](https://www.princetronics.com)** — maker build guides for Arduino, Raspberry Pi and more.
 - <img src="assets/princelundgren-com-icon.svg" width="16" height="16" alt=""> **[princelundgren.com](https://princelundgren.com)** — my portfolio, every layer designed and built by me, from the front end to the AWS it runs on. [How it's built](https://princelundgren.com/projects/princelundgren-com/)
 
 ## More open source
